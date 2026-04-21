@@ -18,7 +18,9 @@ int main(){
     Mahasiswa mhs;
     mhs.nim = 222;
     mhs.nama = "Abro";
-    mhs.nilai = 90.5; 
+    mhs.nilai = 90.5;
+    
+    mhs.printData();
 }
 
 
