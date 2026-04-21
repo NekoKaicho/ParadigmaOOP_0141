@@ -16,6 +16,7 @@ public :
 
 int main(){ 
     Mahasiswa mhs;
+    mhs.nim = 222;
 }
 
 
